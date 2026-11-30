@@ -73,7 +73,8 @@ img { max-width: 100%; }
 .hero { background: linear-gradient(180deg, #0B2A4A 0%, #081F37 100%); padding: 36px 24px 72px; }
 .hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
 .hero-text { flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px; }
-.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0.18em; color: #FFB020; }
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; color: #FFB020; }
+.eyebrow-logo { height: 34px; width: auto; display: block; border-radius: 6px; flex-shrink: 0; }
 .hero h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.06; font-weight: 700; color: #FFFFFF; }
 .hero p { font-size: 19px; line-height: 1.6; color: #D5E3F2; max-width: 540px; }
 .btns { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -237,7 +238,7 @@ body.lb-lock { overflow: hidden; }
 <section class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <div class="eyebrow" data-i18n="hero_eyebrow">ELEKTRICISTË NË SHKODËR</div>
+      <div class="eyebrow"><img class="eyebrow-logo" src="logo-hero.webp" alt="Logo Shkodra Elektrik"><span data-i18n="hero_eyebrow">ELEKTRICISTË NË SHKODËR</span></div>
       <h1 data-i18n="hero_title">Instalime dhe riparime elektrike, të bëra me siguri.</h1>
       <p data-i18n="hero_desc">Brigada jonë punon në Shkodër dhe rrethinat: banesa, biznese, ndërtime të reja dhe sisteme sigurie. Çmim i qartë para se të fillojmë dhe punë e pastër në çdo instalim.</p>
       <div class="btns">
