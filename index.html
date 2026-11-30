@@ -156,6 +156,9 @@ body.lb-lock { overflow: hidden; }
 .contact .mid { display: block; padding: 4px 0; font-size: 20px; font-weight: 600; color: #0B2A4A; text-decoration: none; overflow-wrap: anywhere; }
 .contact .mail { font-size: clamp(15px, 4.7vw, 20px); white-space: nowrap; overflow-wrap: normal; }
 .contact a:hover { text-decoration: underline; color: #0B2A4A; }
+.contact-ig { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; padding: 10px 16px; border-radius: 12px; background: #0B2A4A; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; width: fit-content; transition: background-color 0.2s ease, transform 0.15s ease; }
+.contact-ig:hover { background: #133B63; color: #FFFFFF; text-decoration: none; transform: translateY(-1px); }
+.contact-ig:active { transform: translateY(1px); }
 
 /* footer */
 .site-footer { background: #0B2A4A; padding: 32px 24px 92px; }
@@ -198,7 +201,7 @@ body.lb-lock { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .track, .btn, .nav-pill, .nav a.cta, .dots button span, .wa-float, .ig-link { transition: none; }
+  .track, .btn, .nav-pill, .nav a.cta, .dots button span, .wa-float, .ig-link, .contact-ig { transition: none; }
 }
 </style>
 </head>
@@ -377,6 +380,19 @@ body.lb-lock { overflow: hidden; }
         <div class="label" data-i18n="lbl_email">EMAIL</div>
         <a class="mid mail" href="mailto:elektrikshkodra@gmail.com">elektrikshkodra@gmail.com</a>
       </div>
+      <div>
+        <div class="label" data-i18n="lbl_ig">INSTAGRAM</div>
+        <a class="contact-ig" href="https://www.instagram.com/elektrik_shkodra?hvrq=dDl0YzdrcmZjYXQ5" target="_blank" rel="noopener noreferrer" aria-label="Na ndiqni në Instagram @elektrik_shkodra">
+          <span class="ig-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </span>
+          <span data-i18n="ig_follow">Na ndiqni në Instagram</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -486,6 +502,7 @@ body.lb-lock { overflow: hidden; }
       lbl_hours: "ORARI",
       val_hours: "E hënë – E premte<br>08:00 – 17:00",
       lbl_email: "EMAIL",
+      lbl_ig: "INSTAGRAM",
       footer_text: "Shërbime elektrike në Shkodër",
       ig_follow: "Na ndiqni në Instagram"
     },
@@ -547,6 +564,7 @@ body.lb-lock { overflow: hidden; }
       lbl_hours: "WORKING HOURS",
       val_hours: "Monday – Friday<br>08:00 – 17:00",
       lbl_email: "EMAIL",
+      lbl_ig: "INSTAGRAM",
       footer_text: "Electrical services in Shkodër",
       ig_follow: "Follow us on Instagram"
     }
