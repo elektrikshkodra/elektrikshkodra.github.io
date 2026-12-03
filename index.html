@@ -70,11 +70,11 @@ img { max-width: 100%; }
 .lang-switch button[aria-pressed="true"] { background: #FFB020; color: #0B2A4A; }
 
 /* hero */
-.hero { background: linear-gradient(180deg, #0B2A4A 0%, #081F37 100%); padding: 36px 24px 72px; }
+.hero { background: linear-gradient(180deg, #0B2A4A 0%, #081F37 100%); padding: 28px 24px 72px; }
+.top-logo-bar { display: flex; justify-content: center; margin-bottom: 36px; }
+.top-logo-bar img { width: 100%; max-width: 320px; height: auto; display: block; filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.35)); }
 .hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
 .hero-text { flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px; }
-.eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.18em; color: #FFB020; }
-.eyebrow-logo { height: 34px; width: auto; display: block; border-radius: 6px; flex-shrink: 0; }
 .hero h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.06; font-weight: 700; color: #FFFFFF; }
 .hero p { font-size: 19px; line-height: 1.6; color: #D5E3F2; max-width: 540px; }
 .btns { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -84,8 +84,6 @@ img { max-width: 100%; }
 .btn-primary:hover { background: #FFC24D; color: #0B2A4A; }
 .btn-ghost { border: 2px solid #FFFFFF; color: #FFFFFF; padding: 13px 26px; }
 .btn-ghost:hover { background: #FFFFFF; color: #0B2A4A; }
-.hero-art { flex: 1 1 340px; display: flex; justify-content: center; }
-.hero-art img { width: 100%; max-width: 390px; height: auto; display: block; filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.35)); }
 
 /* sections */
 .section { padding: 80px 24px 40px; }
@@ -239,18 +237,17 @@ body.lb-lock { overflow: hidden; }
 
 <main>
 <section class="hero">
+  <div class="top-logo-bar">
+    <img src="logo-hero.webp" alt="Logo Shkodra Elektrik me monogramin VE" width="807" height="900">
+  </div>
   <div class="wrap">
     <div class="hero-text">
-      <div class="eyebrow"><img class="eyebrow-logo" src="logo-hero.webp" alt="Logo Shkodra Elektrik"><span data-i18n="hero_eyebrow">ELEKTRICISTË NË SHKODËR</span></div>
       <h1 data-i18n="hero_title">Instalime dhe riparime elektrike, të bëra me siguri.</h1>
       <p data-i18n="hero_desc">Brigada jonë punon në Shkodër dhe rrethinat: banesa, biznese, ndërtime të reja dhe sisteme sigurie. Çmim i qartë para se të fillojmë dhe punë e pastër në çdo instalim.</p>
       <div class="btns">
         <a class="btn btn-primary" href="#kontakt" data-i18n="hero_call">Na telefononi</a>
         <a class="btn btn-ghost" href="#sherbimet" data-i18n="hero_services">Shihni shërbimet</a>
       </div>
-    </div>
-    <div class="hero-art">
-      <img src="logo-hero.webp" alt="Logo Shkodra Elektrik me monogramin VE" width="807" height="900">
     </div>
   </div>
 </section>
@@ -439,7 +436,6 @@ body.lb-lock { overflow: hidden; }
       nav_work: "Punimet",
       nav_process: "Si punojmë",
       nav_contact: "Kontakt",
-      hero_eyebrow: "ELEKTRICISTË NË SHKODËR",
       hero_title: "Instalime dhe riparime elektrike, të bëra me siguri.",
       hero_desc: "Brigada jonë punon në Shkodër dhe rrethinat: banesa, biznese, ndërtime të reja dhe sisteme sigurie. Çmim i qartë para se të fillojmë dhe punë e pastër në çdo instalim.",
       hero_call: "Na telefononi",
@@ -501,7 +497,6 @@ body.lb-lock { overflow: hidden; }
       nav_work: "Our Work",
       nav_process: "How We Work",
       nav_contact: "Contact",
-      hero_eyebrow: "ELECTRICIANS IN SHKODËR",
       hero_title: "Safe, reliable electrical installations and repairs.",
       hero_desc: "Our team serves Shkodër and surrounding areas: homes, businesses, new builds, and security systems. Clear upfront pricing and clean workmanship on every job.",
       hero_call: "Call Us",
